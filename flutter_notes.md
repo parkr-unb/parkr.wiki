@@ -28,7 +28,7 @@ For detailed documentation of Android development on Arch Linux, refer to the [A
    directly installed via the AUR and a custom Android Studio installation with
    their wizard.
 
-   <img src="images/flutter-notes/android_sdk_install.png" width="400"/>
+   <img src="./images/flutter-notes/android_sdk_install.png" width="400"/>
 
    The _cmdline-tools_ are also necessary. From the Android Studio home screen, click on Customize, click on All Settings, then, navigate to Appearance \& Behaviour > System Settings > Android SDK. Now, click on the SDK Tools tab and check "Android SDK Command-line Tools (latest)". Once you hit Ok, it should download that.
 
