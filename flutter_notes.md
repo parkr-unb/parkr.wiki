@@ -125,3 +125,15 @@ internet bandwidth, you too can create Flutter mobile apps.
 ## iOS
 
 I have no clue, yet. Prolly only on Mac - thx apple.
+
+# Flutter Setup on FCS Computers
+
+1. Get Android Studio
+    - Go [here](https://developer.android.com/studio) to download Android Studio.
+    - Extract the TAR file
+    - Change into the `android-studio` directory that you have just extracted
+    - Run the `./bin/studio.sh` command to initialize various configuration files
+    - Optionally, add the `{install_location}/android-studio/bin` directory to your PATH variable to run all android studio tools from anywhere
+    - Select the option to *not* send usage statistics to Google
+    - Follow the installation wizard with default settings (ensuring Dracula is set for the theme)
+    - Pray that the computer has enough storage to install the SDK
