@@ -126,6 +126,18 @@ internet bandwidth, you too can create Flutter mobile apps.
 
 I have no clue, yet. Prolly only on Mac - thx apple.
 
+# Flutter Setup on MacOS
+
+1. Get Android Studio
+    - Go [here](https://developer.android.com/studio) to download Android Studio.
+    - Open the DMG file
+    - Drag Android Studio icon into Applications folder
+    - Open Android Studio from Launchpad
+    - Do not send usage statistics to Google
+    - Select Dracula as your theme, along with all other default settings
+
+2. Open the project in Android Studio
+
 # Flutter Setup on FCS Computers
 
 1. Get Android Studio
