@@ -1,5 +1,3 @@
-Welcome to the parkr wiki!
-
 # Running Parkr
 
 ## Android Studio
@@ -15,7 +13,7 @@ Welcome to the parkr wiki!
 - Back in the Device Manager window, click the 'play' button to open the emulator
 
 ## Download APK
-- Navigate to our most recent release of Parkr [here](https://github.com/parkr-unb/parkr)
+- Navigate to our most recent release of Parkr [here](https://github.com/parkr-unb/parkr/releases)
 - Download the APK file
 
 ## Run Parkr
