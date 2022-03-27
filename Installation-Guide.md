@@ -19,5 +19,5 @@
 ## Run Parkr
 - Back in Android Studio, find the downloaded APK in the file explorer
 - Drag the APK file onto the screen of your emulator
-- Click and drag your mouse on the screen of the emulator from top to bottom to open your installed apps
+- Click and drag your mouse on the screen of the emulator from bottom to top to open your installed apps
 - Click on the 'Parkr' application
